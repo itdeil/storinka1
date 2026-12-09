@@ -1,0 +1,133 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 40px 20px;
+  background: #ffffff;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.contact-form {
+  max-width: 912px;
+  margin: 0 auto;
+  background: #1c1c1c;
+  border: 1px solid #2a2a2a;
+}
+
+.form-title {
+  margin: 0;
+  padding: 0 12px;
+  height: 58px;
+  line-height: 58px;
+  background: #222222;
+  color: #fff1c1;
+  font-size: 28px;
+  font-weight: bold;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.row {
+  display: flex;
+  align-items: flex-start;
+  padding: 21px 45px 21px 0;
+  border-top: 1px solid #2c2c2c;
+}
+
+.row label {
+  flex: 0 0 180px;
+  margin-right: 43px;
+  padding-top: 14px;
+  text-align: right;
+  color: #b5b5b5;
+  font-size: 20px;
+  letter-spacing: 1px;
+}
+
+.req {
+  font-size: 14px;
+  vertical-align: super;
+  line-height: 0;
+}
+
+.row input,
+.row textarea {
+  background: #262626;
+  border: 1px solid #333333;
+  color: #dddddd;
+  font-family: inherit;
+  font-size: 18px;
+  padding: 0 14px;
+}
+
+.row input {
+  width: 393px;
+  max-width: 100%;
+  height: 62px;
+}
+
+.row input:focus,
+.row textarea:focus {
+  outline: 2px solid #b8231a;
+  outline-offset: 0;
+}
+
+.row-message {
+  padding-top: 37px;
+  padding-bottom: 0;
+}
+
+.row-message label {
+  padding-top: 4px;
+}
+
+.row-message textarea {
+  width: 643px;
+  max-width: 100%;
+  height: 285px;
+  padding: 14px;
+  resize: vertical;
+}
+
+.actions {
+  padding: 28px 45px 23px 0;
+  text-align: right;
+}
+
+.actions button {
+  width: 178px;
+  height: 44px;
+  background: #b8231a;
+  border: 1px solid #d0463c;
+  color: #ffffff;
+  font-family: inherit;
+  font-size: 22px;
+  cursor: pointer;
+}
+
+.actions button:hover,
+.actions button:focus-visible {
+  background: #d02a20;
+}
+
+@media (max-width: 700px) {
+  .row {
+    flex-direction: column;
+    padding: 16px 20px;
+  }
+  .row label {
+    flex: none;
+    margin: 0 0 8px;
+    padding-top: 0;
+    text-align: left;
+  }
+  .row input,
+  .row textarea {
+    width: 100%;
+  }
+  .actions {
+    padding-right: 20px;
+  }
+}
